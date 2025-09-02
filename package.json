@@ -1,0 +1,22 @@
+{
+    "name": "resume-builder",
+    "version": "0.0.0",
+    "private": true,
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "preview": "vite preview"
+    },
+    "dependencies": {
+        "@primevue/themes": "^4.3.8",
+        "gsap": "^3.13.0",
+        "primeflex": "^4.0.0",
+        "primeicons": "^7.0.0",
+        "primevue": "^4.3.8",
+        "vue": "^3.3.4"
+    },
+    "devDependencies": {
+        "@vitejs/plugin-vue": "^4.3.1",
+        "vite": "^4.4.9"
+    }
+}
